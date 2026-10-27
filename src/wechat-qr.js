@@ -9,7 +9,7 @@
 //      微信导出的有时是 .png 有时是 .JPG,换了扩展名却没改 QR_SRC,
 //      页面上就是一个破图框,而且本地开发看不出来,只有线上才会空)
 //   3. 把下面的 QR_EXPIRES 改成新码的失效日
-export const QR_EXPIRES = '2026-10-21'   // 当前这张码的失效日(含当天)
+export const QR_EXPIRES = '2026-11-02'   // 当前这张码的失效日(含当天)
 
 export const QR_SRC = 'images/Group chat_波士顿粉面王Noodle Fan.png'
 
