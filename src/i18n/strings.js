@@ -78,6 +78,7 @@ const strings = {
       ],
       scan: 'WeChat → Discover → Scan. On a phone, press and hold the code to save it, then scan from your album.',
       alt: 'WeChat group QR code for NoodleFan Boston',
+      expired: 'The group code is being refreshed \u2014 WeChat rotates it every 7 days. Mention it in your order notes or reply to your confirmation email and we\u2019ll send you the current one.',
     },
     pickup: {
       title: 'How would you like to pick up?',
@@ -233,6 +234,7 @@ const strings = {
       ],
       scan: '微信 → 发现 → 扫一扫;用手机看的话,长按二维码保存到相册再扫。',
       alt: '粉面王波士顿微信群二维码',
+      expired: '群二维码更新中 —— 微信群码每 7 天失效一次。在下单备注里说一声，或回复确认邮件，我们把最新的码发给你。',
     },
     pickup: {
       title: '选择取餐方式',

@@ -211,18 +211,19 @@ export default function OrderStatus({ sessionId, t, lang, setLang }) {
 
             <div className="os-help">
               <p className="os-help-title">{s.helpTitle}</p>
-              {qrValid() && (
-                <div className="os-help-actions">
-                  <button className="os-help-btn" onClick={() => setWechatOpen(true)}>
-                    {/* 带个小码缩略图 —— 跟导航栏那个入口同一套裁切(见 wechat.css),
-                        客人看见是二维码才会想到「哦,这个能扫」。 */}
-                    <span className="wechat-nav-thumb" aria-hidden="true">
-                      <img src={`${import.meta.env.BASE_URL}${QR_SRC}`} alt="" />
-                    </span>
-                    {s.helpWechat}
-                  </button>
-                </div>
-              )}
+              <div className="os-help-actions">
+                <button className="os-help-btn" onClick={() => setWechatOpen(true)}>
+                  {/* 带个小码缩略图 —— 跟导航栏那个入口同一套裁切(见 wechat.css),
+                      客人看见是二维码才会想到「哦,这个能扫」。码过期时放占位,
+                      入口不消失 —— 点开会告诉客人码在换。 */}
+                  <span className="wechat-nav-thumb" aria-hidden="true">
+                    {qrValid()
+                      ? <img src={`${import.meta.env.BASE_URL}${QR_SRC}`} alt="" />
+                      : <span className="wechat-nav-thumb-fallback">微信</span>}
+                  </span>
+                  {s.helpWechat}
+                </button>
+              </div>
               <p className="os-help-email">{s.helpEmail}</p>
             </div>
 

@@ -19,7 +19,7 @@ const menu = [
   {
     id: 1,
     category: 'noodle',
-    price: 17.99,
+    price: 16.99,
     image: '/images/Golden%20Curry%20Beef%20Noodle.png',
     nameEn: 'Golden Curry Beef Noodle',
     nameZh: '天津黄汤牛肉拉面',
@@ -31,7 +31,7 @@ const menu = [
   {
     id: 2,
     category: 'noodle',
-    price: 17.99,
+    price: 16.99,
     image: '/images/Taiwanese%20Beef%20Noodle.png',
     nameEn: 'Taiwanese Beef Noodle',
     nameZh: '台式牛肉面',
@@ -43,7 +43,7 @@ const menu = [
   {
     id: 3,
     category: 'ricenoodle',
-    price: 15.99,
+    price: 16.99,
     image: '/images/Authentic%20Jiangxi%20Fried%20Rice%20Noodle.png',
     nameEn: 'Authentic Jiangxi Fried Rice Noodle',
     nameZh: '招牌江西炒粉',
@@ -55,7 +55,7 @@ const menu = [
   {
     id: 4,
     category: 'ricenoodle',
-    price: 13.99,
+    price: 12.99,
     image: '/images/Jiangxi%20Garden%20Mushroom%20Rice%20Noodle%20Soup.png',
     nameEn: 'Jiangxi Pork Bone & Mushroom Rice Noodle Soup',
     nameZh: '江西三鲜脊骨泡粉',
@@ -67,7 +67,7 @@ const menu = [
   {
     id: 5,
     category: 'ricenoodle',
-    price: 17.99,
+    price: 16.99,
     image: '/images/Jiangxi%20Spicy%20Beef%20Rice%20Noodle%20Soup.png',
     nameEn: 'Jiangxi Spicy Beef Rice Noodle Soup',
     nameZh: '江西香辣牛肉泡粉',
@@ -75,6 +75,42 @@ const menu = [
     shortEn: 'Spicy Beef',
     descEn: 'Rice noodles in clear pork bone broth, topped with chili-simmered beef in fragrant red oil, with soybeans, scallion, cilantro and crisp pickled greens.',
     descZh: '猪骨清汤打底，铺上小火慢煨的红油香辣牛肉块，配黄豆、葱、香菜与爽口小咸菜，鲜辣入味，江西招牌。',
+  },
+  {
+    id: 27,
+    category: 'ricenoodle',
+    price: 16.99,
+    image: '/images/jiangxi-fried-rice-cakes.png',
+    nameEn: 'Authentic Jiangxi Fried Rice Cakes',
+    nameZh: '招牌江西炒年糕',
+    shortZh: '炒年糕',
+    shortEn: 'Fried Rice Cakes',
+    descEn: 'Chewy sliced rice cakes wok-tossed with egg, pork, cabbage, baby bok choy and crisp pickled greens — smoky, savory street-food style.',
+    descZh: '江西街头味的大火猛炒年糕，软糯弹牙的年糕片，配鸡蛋、猪肉丝、包菜、小油菜与爽口小咸菜，锅气十足、咸香够味。',
+  },
+  {
+    id: 28,
+    category: 'ricenoodle',
+    price: 16.99,
+    image: '/images/jiangxi-spicy-beef-tripe-rice-noodle.png',
+    nameEn: 'Jiangxi Spicy Beef Tripe Rice Noodle Soup',
+    nameZh: '江西香辣牛杂泡粉',
+    shortZh: '香辣牛杂泡粉',
+    shortEn: 'Spicy Beef Tripe',
+    descEn: 'Rice noodles in clear pork bone broth with chili-braised beef tripe and shank in red oil, with soybeans, scallion, cilantro and crisp pickled greens.',
+    descZh: '猪骨清汤打底，铺上红油慢煨的牛肚与牛腱，配黄豆、葱、香菜与爽口小咸菜，鲜辣够味，越嚼越香。',
+  },
+  {
+    id: 29,
+    category: 'ricenoodle',
+    price: 16.99,
+    image: '/images/jiangxi-spicy-beef-and-tripe-rice-noodle.png',
+    nameEn: 'Jiangxi Spicy Beef & Tripe Combo Rice Noodle Soup',
+    nameZh: '江西香辣牛肉牛杂双拼泡粉',
+    shortZh: '牛肉牛杂双拼',
+    shortEn: 'Beef & Tripe Combo',
+    descEn: 'Rice noodles in pork bone broth with chili-braised brisket, tripe and shank in red oil, with soybeans, scallion, cilantro and crisp pickled greens.',
+    descZh: '猪骨清汤打底，牛腩、牛肚、牛腱三样一次吃齐，红油慢煨，配黄豆、葱、香菜与爽口小咸菜，鲜辣够味。',
   },
   // 台北夜市卤肉饭(id 6)2026-10 从网站下架 —— 只是不在网上卖,
   // Drive 的菜品定价表和外卖平台菜单不动。要恢复的话连同 202 套餐、
@@ -115,7 +151,7 @@ const menu = [
   {
     id: 25,
     category: 'side',
-    price: 12.99,
+    price: 11.99,
     image: '/images/Butter-Roasted%20Corn%20Ribs%20%E7%84%A6%E9%A6%99%E9%BB%84%E6%B2%B9%E7%8E%89%E7%B1%B3%E6%8E%92.png',
     nameEn: 'Butter-Roasted Corn Ribs',
     nameZh: '焦香黄油玉米排',
@@ -125,12 +161,43 @@ const menu = [
   {
     id: 26,
     category: 'side',
-    price: 12.99,
+    price: 11.99,
     image: '/images/Spicy%20Butter%20Corn%20Ribs%20%E9%A6%99%E8%BE%A3%E9%BB%84%E6%B2%B9%E7%8E%89%E7%B1%B3%E6%8E%92.png',
     nameEn: 'Spicy Butter Corn Ribs',
     nameZh: '香辣黄油玉米排',
     descEn: 'Sweet corn ribs roasted till the edges char, brushed with butter and finished with a dusting of ground chili.',
     descZh: '甜玉米竖切成条，烤到边缘焦糖化微微卷起，刷上化开的黄油，再撒一层辣椒面。奶香打底，辣得香而不冲。',
+  },
+
+  {
+    id: 34,
+    category: 'side',
+    price: 13.99,
+    image: '/images/soy-braised-beef.png',
+    nameEn: 'Chili Garlic Soy-Braised Beef',
+    nameZh: '酱牛肉',
+    descEn: 'Beef slow-braised in soy and spices, sliced thick and finished with chili oil, garlic and scallion.',
+    descZh: '酱香慢卤的牛肉切厚片，浇一勺蒜香红油，撒青椒葱段，咸香带劲，越嚼越有味。',
+  },
+  {
+    id: 35,
+    category: 'side',
+    price: 8.99,
+    image: '/images/popcorn-chicken.png',
+    nameEn: 'Popcorn Chicken',
+    nameZh: '盐酥鸡',
+    descEn: 'Taiwanese-style fried chicken bites, crisp outside and juicy inside. Fried in shared oil.',
+    descZh: '台式盐酥鸡，腌入味后裹粉现炸，外壳酥脆、里头多汁。与其它油炸食品共用油锅。',
+  },
+  {
+    id: 36,
+    category: 'side',
+    price: 6.99,
+    image: '/images/beef-potstickers.png',
+    nameEn: 'Crispy Lace Beef Potstickers (6 pcs)',
+    nameZh: '冰花牛肉煎饺（6只）',
+    descEn: 'Juicy beef dumplings pan-fried on a golden lace crust — crisp on the bottom, tender on top. Six per order.',
+    descZh: '金黄冰花脆底，饺皮软弹，牛肉馅汁水足，外脆里嫩最过瘾。一份六只。',
   },
 
   // ── 饮料 Drinks (single-order) ──
@@ -193,7 +260,7 @@ const menu = [
   {
     id: 22,
     category: 'noodle',
-    price: 17.99,
+    price: 16.99,
     image: '/images/Lanzhou%20Beef%20Noodle%20Soup.png',
     nameEn: 'Lanzhou Beef Noodle Soup',
     nameZh: '兰州牛肉拉面',
@@ -207,7 +274,7 @@ const menu = [
   {
     id: 24,
     category: 'noodle',
-    price: 12.99,
+    price: 11.99,
     image: '/images/Wuhan%20Hot-Dry%20Sesame%20Noodles%20%E6%AD%A6%E6%B1%89%E7%83%AD%E5%B9%B2%E9%9D%A2.png',
     nameEn: 'Wuhan Hot-Dry Sesame Noodles',
     nameZh: '武汉热干面',
@@ -217,11 +284,61 @@ const menu = [
     descZh: '武汉人的早午晚餐顶配。碱水面掸得根根爽利，拌上浓香芝麻酱，配酸豆角、榨菜和葱花，干拌不带汤，越拌越香。含花生、大豆、小麦、芝麻。',
   },
 
+  // ── 襄阳 / 武汉 ──
+  {
+    id: 30,
+    category: 'noodle',
+    price: 16.99,
+    image: '/images/xiangyang-spicy-beef-noodle.png',
+    nameEn: 'Xiangyang Spicy Beef Noodle Soup',
+    nameZh: '襄阳香辣牛肉面',
+    shortZh: '襄阳牛肉面',
+    shortEn: 'Xiangyang Beef',
+    descEn: 'Chewy alkaline wheat noodles in fiery beef-tallow chili broth with braised beef, kelp knots, tofu puffs, scallion and cilantro. Hubei\u2019s breakfast bowl.',
+    descZh: '襄阳人早上就吃这一碗。牛油红汤够辣够劲，碱水面筋道弹牙，配卤牛肉、海带结、豆腐泡，撒葱和香菜，一口下去人就醒了。',
+  },
+  {
+    id: 31,
+    category: 'noodle',
+    price: 16.99,
+    image: '/images/xiangyang-spicy-beef-tripe-noodle.png',
+    nameEn: 'Xiangyang Spicy Beef Tripe Noodle Soup',
+    nameZh: '襄阳香辣牛杂面',
+    shortZh: '襄阳牛杂面',
+    shortEn: 'Xiangyang Tripe',
+    descEn: 'Chewy alkaline wheat noodles in fiery beef-tallow chili broth with braised tripe, kelp knots, tofu puffs, scallion and cilantro. Hubei\u2019s breakfast bowl.',
+    descZh: '襄阳人早上就吃这一碗。牛油红汤够辣够劲，碱水面筋道弹牙，配软糯牛杂、海带结、豆腐泡，撒葱和香菜，越嚼越香。',
+  },
+  {
+    id: 32,
+    category: 'noodle',
+    price: 16.99,
+    image: '/images/wuhan-braised-beef-fried-noodle.png',
+    nameEn: 'Wuhan Braised Beef Stir-Fried Noodle',
+    nameZh: '武汉卤牛肉炒面',
+    shortZh: '卤牛肉炒面',
+    shortEn: 'Braised Beef Fried Noodle',
+    descEn: 'Thick wheat noodles wok-fried with soy-braised beef, bean sprouts, greens and scallion, topped with a fried egg. Served dry, no broth.',
+    descZh: '武汉风味大火炒面，粗圆面裹足酱汁，配卤到入味的牛肉片、豆芽、青菜和葱花，盖一颗现煎荷包蛋，干炒不带汤。',
+  },
+  {
+    id: 33,
+    category: 'noodle',
+    price: 13.99,
+    image: '/images/cold-noodle-bowl.png',
+    nameEn: 'Fresh Cold Noodle Bowl',
+    nameZh: '低卡凉面',
+    shortZh: '凉面',
+    shortEn: 'Cold Noodle',
+    descEn: 'Chilled noodles tossed in savory sauce with luncheon meat, cucumber, carrot, peanuts, bean sprouts, scallion and cilantro. Crisp and refreshing.',
+    descZh: '凉面拌上酱汁，配低钠午餐肉、黄瓜丝、胡萝卜丝、花生、豆芽，撒葱和香菜，清爽脆口，不腻不重。',
+  },
+
   // ── 双人套餐 Combo for Two ──
   {
     id: 201,
     category: 'combo2',
-    price: 34.99,
+    price: 32.99,
     image: '/images/Jiangxi%20Garden%20Mushroom%20Rice%20Noodle%20Soup.png',
     images: ['/images/Jiangxi%20Garden%20Mushroom%20Rice%20Noodle%20Soup.png', '/images/Jiangxi%20Spicy%20Beef%20Rice%20Noodle%20Soup.png'],
     nameEn: 'Jiangxi Brothers Combo for Two (Incl. 2 Drinks)',
@@ -255,7 +372,7 @@ const menu = [
   {
     id: 205,
     category: 'combo2',
-    price: 37.99,
+    price: 35.99,
     image: '/images/Taiwanese%20Beef%20Noodle.png',
     images: ['/images/Taiwanese%20Beef%20Noodle.png', '/images/Jiangxi%20Spicy%20Beef%20Rice%20Noodle%20Soup.png'],
     nameEn: 'Twin Beef Combo for Two (Incl. 2 Drinks)',
@@ -266,7 +383,7 @@ const menu = [
   {
     id: 206,
     category: 'combo2',
-    price: 37.99,
+    price: 35.99,
     image: '/images/Jiangxi%20Spicy%20Beef%20Rice%20Noodle%20Soup.png',
     images: ['/images/Jiangxi%20Spicy%20Beef%20Rice%20Noodle%20Soup.png', '/images/Golden%20Curry%20Beef%20Noodle.png'],
     nameEn: 'Beef Duo · Rice Noodle & Wheat Noodle (Incl. 2 Drinks)',
@@ -367,11 +484,17 @@ const SPICE = {
   mild:    { id: 'mild',    nameEn: 'Mild',          nameZh: '小辣' },
   regular: { id: 'regular', nameEn: 'Regular Spicy', nameZh: '正常辣' },
   extra:   { id: 'extra',   nameEn: 'Extra Spicy',   nameZh: '加辣' },
+  jiangxi: { id: 'jiangxi', nameEn: 'Jiangxi Hot',    nameZh: '江西辣' },
 }
 const NOODLE = [
   { id: 'thick', nameEn: 'Thick Round Noodles', nameZh: '粗面' },
   { id: 'wide',  nameEn: 'Wide Flat Noodles',   nameZh: '宽面' },
   { id: 'udon',  nameEn: 'Udon Noodles',        nameZh: '乌冬面' },
+]
+// 油度 —— 襄阳牛油红汤专用。平台菜单把它放在「面型」那一列的位置。
+const OIL = [
+  { id: 'less',    nameEn: 'Less Oil', nameZh: '少油' },
+  { id: 'regular', nameEn: 'Regular',  nameZh: '正常' },
 ]
 const REMOVE = {
   scallion: { id: 'no-scallion', nameEn: 'No Scallion',           nameZh: '不要葱' },
@@ -397,6 +520,11 @@ const ADDONS = {
   hamSausage:     { id: 'add-hamsausage',     nameEn: 'Extra Ham Sausage',  nameZh: '加火腿肠', delta: 3 },
   tofuKnots:      { id: 'add-tofuknots',      nameEn: 'Extra Tofu Knots',   nameZh: '加豆腐结', delta: 3 },
   beefBalls:      { id: 'add-beefballs',      nameEn: 'Extra Beef Balls',   nameZh: '加牛肉丸', delta: 4.5 },
+  beefTripe:      { id: 'add-beeftripe',      nameEn: 'Extra Beef Tripe',   nameZh: '加额外牛杂',     delta: 4.5 },
+  beefAndTripe:   { id: 'add-beefandtripe',   nameEn: 'Extra Beef & Tripe', nameZh: '加额外牛肉牛杂', delta: 4.5 },
+  tofuPuffs:      { id: 'add-tofupuffs',      nameEn: 'Extra Tofu Puffs',   nameZh: '加额外豆腐泡',   delta: 3.5 },
+  kelpKnots:      { id: 'add-kelpknots',      nameEn: 'Extra Kelp Knots',   nameZh: '加额外海带结',   delta: 3.5 },
+  teaEgg:         { id: 'add-teaegg',         nameEn: 'Tea Egg',            nameZh: '茶叶蛋',         delta: 2 },
 }
 
 // ── 套餐 Make it a Combo ───────────────────────────────────────────────────
@@ -431,6 +559,17 @@ const MODIFIERS = {
   4: { spice: [['none', 'extra'], 'none'],                                       remove: ['scallion', 'cilantro', 'pickle', 'woodear', 'soybean', 'shiitake'], combo: ['tofu', 'balls', 'deluxe'], addon: ['riceNoodles', 'gardenMushroom', 'egg', 'vegetables', 'hamSausage', 'tofuKnots', 'beefBalls'] },
   5: { spice: [['mild', 'regular', 'extra'], 'regular'],                         remove: ['scallion', 'cilantro', 'pickle'],                                  combo: ['tofu', 'balls', 'deluxe'], addon: ['riceNoodles', 'beefBrisket', 'egg', 'vegetables', 'hamSausage', 'tofuKnots', 'beefBalls'] },
   22:{ spice: [['none', 'extra'], 'none'],                     noodle: 'thick', remove: ['scallion', 'cilantro'],                                  combo: ['tofu', 'balls', 'deluxe'], addon: ['noodles', 'beefBrisket', 'egg', 'vegetables', 'hamSausage', 'tofuKnots', 'beefBalls'] },
+  // 炒年糕:与炒粉同一套,只是没有「加粉」。
+  27:{ spice: [['none', 'mild', 'regular', 'extra', 'jiangxi'], 'regular'],         remove: ['pickle'],                         combo: ['ham'],                     addon: ['shreddedPork', 'egg', 'vegetables', 'hamSausage', 'tofuKnots', 'beefBalls'] },
+  28:{ spice: [['mild', 'regular', 'extra'], 'regular'],                            remove: ['scallion', 'cilantro', 'pickle'], combo: ['tofu', 'balls', 'deluxe'], addon: ['riceNoodles', 'beefTripe', 'vegetables', 'tofuKnots', 'beefBalls'] },
+  29:{ spice: [['mild', 'regular', 'extra'], 'regular'],                            remove: ['scallion', 'cilantro', 'pickle'], combo: ['tofu', 'balls', 'deluxe'], addon: ['riceNoodles', 'beefAndTripe', 'vegetables', 'tofuKnots', 'beefBalls'] },
+  // 襄阳:碱水面固定,不选面型;改成选油度。
+  30:{ spice: [['mild', 'regular', 'extra'], 'regular'],           oil: 'regular',  remove: ['scallion', 'cilantro'],           combo: ['tofu', 'balls', 'deluxe'], addon: ['noodles', 'beefBrisket', 'vegetables', 'tofuPuffs', 'kelpKnots', 'tofuKnots', 'beefBalls'] },
+  31:{ spice: [['mild', 'regular', 'extra'], 'regular'],           oil: 'regular',  remove: ['scallion', 'cilantro'],           combo: ['tofu', 'balls', 'deluxe'], addon: ['noodles', 'beefTripe', 'vegetables', 'tofuPuffs', 'kelpKnots', 'tofuKnots', 'beefBalls'] },
+  // 卤牛肉炒面:干炒不带汤,没有面型也没有套餐。
+  32:{ spice: [['none', 'mild', 'regular', 'extra'], 'regular'],                    remove: ['scallion'],                       addon: ['beefBrisket', 'vegetables', 'scallionEgg'] },
+  // 凉面:冷食,没有不辣档。
+  33:{ spice: [['mild', 'regular'], 'regular'],                                     remove: ['scallion', 'cilantro'],           addon: ['teaEgg', 'scallionEgg'] },
   // 热干面:干拌不带汤,所以没有「面型」(就是碱水面)也没有套餐。
   24:{ spice: [['none', 'mild', 'regular', 'extra'], 'regular'],                   remove: ['scallion'],                                            addon: ['pickledBeans', 'mustardStem', 'scallionEgg'] },
   21:{ spice: [['none', 'extra'], 'none'],                                       remove: ['scallion', 'cilantro'],                                            combo: ['tofu', 'balls', 'deluxe'], addon: ['egg', 'vegetables', 'hamSausage', 'tofuKnots', 'beefBalls'] },
@@ -447,6 +586,7 @@ for (const [comboId, bases] of Object.entries(COMBO2_BASE)) {
   MODIFIERS[comboId] = {
     spice: a.spice ?? b.spice,
     noodle: a.noodle ?? b.noodle,
+    oil: a.oil ?? b.oil,
     remove: [...new Set([...(a.remove ?? []), ...(b.remove ?? [])])],
     addon: ['egg', 'vegetables', 'hamSausage', 'tofuKnots', 'beefBalls'],
     drinks: 2,
@@ -478,6 +618,13 @@ for (const dish of menu) {
       id: 'noodle', type: 'single', required: true, default: m.noodle,
       nameEn: 'Noodle type', nameZh: '面型',
       choices: NOODLE,
+    })
+  }
+  if (m.oil) {
+    groups.push({
+      id: 'oil', type: 'single', required: true, default: m.oil,
+      nameEn: 'Oil level', nameZh: '油度',
+      choices: OIL,
     })
   }
   if (m.remove) {

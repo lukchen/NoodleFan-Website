@@ -257,28 +257,29 @@ export default function Checkout({ t, onClose }) {
 
           {/* 邮件是保底,群是更快的那条路 —— 紧挨着邮箱放,说的是同一件事:
               「我们怎么通知你」。不在群里的客人照样能下单,所以这里只是邀请。 */}
-          {qrValid() && (
-            <div className="checkout-wechat">
-              {/* 这里的码只有 88px,直接扫勉强 —— 点一下开大图才是正经的扫码路径 */}
-              <button
-                type="button"
-                className="checkout-wechat-thumb"
-                onClick={() => setWechatOpen(true)}
-                aria-label={t.checkout.wechatTitle}>
-                <img
-                  src={`${import.meta.env.BASE_URL}${QR_SRC}`}
-                  alt={t.wechat.alt}
-                  width="450"
-                  height="708"
-                  loading="lazy"
-                />
-              </button>
-              <div className="checkout-wechat-text">
-                <strong>{t.checkout.wechatTitle}</strong>
-                <p>{t.checkout.wechatBody}</p>
-              </div>
+          <div className="checkout-wechat">
+            {/* 这里的码只有 88px,直接扫勉强 —— 点一下开大图才是正经的扫码路径。
+                码过期时不放图(扫出来是报错页),但入口留着,点开有说明。 */}
+            <button
+              type="button"
+              className="checkout-wechat-thumb"
+              onClick={() => setWechatOpen(true)}
+              aria-label={t.checkout.wechatTitle}>
+              {qrValid()
+                ? <img
+                    src={`${import.meta.env.BASE_URL}${QR_SRC}`}
+                    alt={t.wechat.alt}
+                    width="450"
+                    height="708"
+                    loading="lazy"
+                  />
+                : <span className="wechat-nav-thumb-fallback">微信</span>}
+            </button>
+            <div className="checkout-wechat-text">
+              <strong>{t.checkout.wechatTitle}</strong>
+              <p>{qrValid() ? t.checkout.wechatBody : t.wechat.expired}</p>
             </div>
-          )}
+          </div>
 
 {fixedRun ? (
             <div className="checkout-fixed-run">

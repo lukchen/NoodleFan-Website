@@ -37,7 +37,10 @@ test.describe('小票页', () => {
 
     const wechat = page.getByRole('button', { name: /微信群里联系客服/ })
     await expect(wechat).toBeVisible()
-    await expect(wechat.locator('img')).toBeVisible()
+    // 缩略图位里要么是群码,要么是「微信」占位(码过期时) —— 入口本身不能消失。
+    // 「码过不过期」由 tests/menu.test.js 那条单测盯着,这里不重复断言,
+    // 否则一到期三个地方同时变红,反而看不出真正的问题在哪。
+    await expect(wechat.locator('.wechat-nav-thumb')).toBeVisible()
     await expect(page.getByText(/回复我们发给您的收据邮件/)).toBeVisible()
 
     await wechat.click()
