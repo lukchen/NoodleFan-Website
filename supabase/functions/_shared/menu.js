@@ -242,6 +242,17 @@ const menu = [
     descZh: '瓶装水。',
   },
 
+  {
+    id: 37,
+    category: 'drink',
+    price: 3.5,
+    image: '/images/walovi-herbal-tea.png',
+    nameEn: 'Walovi Herbal Tea',
+    nameZh: '王老吉',
+    descEn: 'Canned Walovi herbal tea — lightly sweet, served chilled.',
+    descZh: '罐装王老吉凉茶，清甜微苦，冰镇更解腻。',
+  },
+
   // ── 汤 Soups ──
   {
     id: 21,
@@ -543,6 +554,8 @@ const COMBO = {
 // 现为 false：默认单点，套餐由客人主动选 —— 不替客人做加价决定。
 export const COMBO_DEFAULT_ON = false
 
+// 套餐饮料只放 $2.50 这一档 —— 套餐加价是按 $2.50 的饮料算的,
+// 把 $3.50 的王老吉放进来,客人每选一次就少赚 $1。王老吉单点。
 const COMBO_DRINK = [
   { id: 'water', nameEn: 'Bottled Water', nameZh: '矿泉水' },
   { id: 'coke',  nameEn: 'Coke',          nameZh: '可乐' },
